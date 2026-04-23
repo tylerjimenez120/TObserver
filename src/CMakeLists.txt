@@ -1,0 +1,3 @@
+add_subdirectory(observer)
+add_executable(observer_app main.cpp)
+target_link_libraries(observer_app PRIVATE observer_lib)
